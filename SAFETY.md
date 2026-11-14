@@ -42,4 +42,4 @@ Open a support issue from the [Support page](https://voplica.com/support); a mod
 
 ## Private by design
 
-Your private items are visible only to you — and to our moderators when our safety systems flag one for review. Choose the Sensitive mode to keep a job's GPU work off public marketplace hardware.
+Your private items are visible only to you — and to our moderators when our safety systems flag one for review. Choose Trusted generation to keep a job's GPU work off public marketplace hardware.
