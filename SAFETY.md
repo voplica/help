@@ -34,7 +34,7 @@ Repeated violations close the account, and the person may not register again.
 
 ## How do I report content?
 
-Sign in, open the item, voice, model, character, dataset, workflow or profile and choose **Report**: it is in the ⋯ menu or behind the flag icon. Pick the reasons and add details if you can; our team will review your report. A report is not a legal notice: for a copyright notice, use the form in [DMCA.md](DMCA.md). This forum is public, so never post the reported content here.
+Sign in, open the item, voice, model, character, dataset, workflow or profile and choose **Report**: it is in the ⋯ menu or behind the flag icon. Pick the reasons and add details if you can; our team will review your report. A report is not a legal notice: for a copyright notice, use the form in [DMCA.md](DMCA.md); to have an intimate picture or video of you removed, see [INTIMATE-IMAGES.md](INTIMATE-IMAGES.md). This forum is public, so never post the reported content here.
 
 ## Can I appeal a decision?
 
